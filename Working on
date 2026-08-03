@@ -43,6 +43,7 @@ Safe direction:
 For each starting nation:
 
 - Treasury.
+- Starting resource stockpiles.
 - Monthly income.
 - Monthly expenses.
 - Manpower pool.
@@ -55,6 +56,30 @@ For each starting nation:
 - Starting rivals/friends.
 - Starting claims/cores.
 - Starting tutorial objective.
+
+## Starting Balance Still Needs Numbers
+
+Approved direction: The Grand World should have higher costs, longer action times, and larger starting treasuries/resources than the reference pace.
+
+Still need exact values for:
+
+- Major nation starting treasury bands.
+- Regional power starting treasury bands.
+- Minor nation starting treasury bands.
+- Survival-minor starting treasury bands.
+- Starting food/grain/fish/livestock reserves.
+- Starting timber/stone reserves.
+- Starting iron reserves.
+- Starting cloth and convoy-related reserves.
+- Starting luxury/high-value trade goods.
+- How many opening actions each nation can afford.
+
+Safe placeholder direction:
+
+- Major nations should start with enough money/resources for several simultaneous projects, army upkeep, recruitment, supply, and diplomacy.
+- Minor nations should start with enough for at least one meaningful build, one military or diplomacy move, and one tutorial goal.
+- Survival minors should be tight but not helpless.
+- Exact numbers should be tuned after the first playable economy loop exists.
 
 ## Economy Formulas Still Needed
 
