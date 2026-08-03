@@ -1,1 +1,350 @@
+# Working On
 
+Project: The Grand World
+Last updated: August 3, 2026
+Status: Planning topics still expanding or not fully locked
+
+## Immediate Planning Priority
+
+The biggest next planning task is the first 1444-inspired map/scenario data.
+
+Needed next:
+
+- Exact first map boundary.
+- Province count target.
+- First province list.
+- Starting owner for each province.
+- Terrain for each province.
+- Resource for each province.
+- Trade node for each province.
+- Port yes/no.
+- City/supply-source yes/no.
+- Neighbor connections.
+- Starting buildings.
+
+## 1444 Map Work
+
+Still expanding:
+
+- Whether the first map includes only Balkans/Anatolia/Aegean or also Egypt/Red Sea/Ethiopia/Horn in playable form.
+- Which distant areas are real provinces and which are abstract route endpoints.
+- Exact province shapes and names.
+- Which 1444 nations are playable, AI-only, or delayed.
+- How detailed historical accuracy should be versus gameplay clarity.
+
+Safe direction:
+
+- Use a 1444-inspired strategic province map.
+- Do not use modern borders as the main map basis.
+- Simplify where needed for Roblox performance and readable gameplay.
+
+## Scenario Data Still Needed
+
+For each starting nation:
+
+- Treasury.
+- Monthly income.
+- Monthly expenses.
+- Manpower pool.
+- Starting army.
+- Starting stability.
+- Starting national focus.
+- Starting research progress.
+- Starting buildings.
+- Starting trade power.
+- Starting rivals/friends.
+- Starting claims/cores.
+- Starting tutorial objective.
+
+## Economy Formulas Still Needed
+
+Need exact first formulas for:
+
+- Tax income.
+- Province production.
+- Goods produced.
+- Trade value.
+- Trade power.
+- Trade-node income share.
+- Army maintenance.
+- Building cost.
+- Loan size and repayment.
+- Stability effects on income/unrest.
+
+## Political/Admin Power Still Needs Locking
+
+Open decisions:
+
+- Final name: political power, admin power, government power, authority, or something else.
+- Monthly gain formula.
+- What spends it.
+- Whether Council Hall and similar buildings increase it.
+- Whether policies, diplomacy, research, and formables all use it.
+
+## Diplomacy Still Expanding
+
+Need deeper planning for:
+
+- Improve relations.
+- Alliances.
+- Non-aggression pacts.
+- Guarantees/protections.
+- Rivalries.
+- Embargoes.
+- Military access.
+- Subjects/vassals.
+- Diplomatic annexation.
+- Breaking alliances/protections/trade deals in peace treaties.
+- Historical starting diplomacy for 1444.
+
+Safe direction:
+
+- Use structured diplomacy actions, not freeform text as game mechanics.
+- Add improve relations and guarantees before complex vassal annexation.
+
+## AI Still Expanding
+
+Need deeper planning for:
+
+- AI stances/opinions.
+- AI alliances.
+- AI rivalries.
+- AI protections/guarantees.
+- AI embargo behavior.
+- AI pathfinding.
+- AI supply-route awareness.
+- Hidden AI personalities versus player-visible stances.
+
+Visible stance ideas:
+
+- Friendly.
+- Neutral.
+- Cautious.
+- Threatened.
+- Hostile.
+- Rival.
+- Protective.
+
+Hidden personality ideas:
+
+- Builder.
+- Trader.
+- Defensive.
+- Expansionist.
+- Opportunist.
+- Balanced.
+
+## War And Peace Still Expanding
+
+Need exact designs for:
+
+- War goals.
+- War score.
+- Occupation value.
+- Casualty counters.
+- Equipment losses.
+- Convoy losses.
+- Peace-deal score/cost.
+- Truce duration.
+- Releasing subjects/vassals.
+- Canceling alliances/protections in peace.
+- Returning land.
+- Taking money.
+- Trade terms in peace.
+
+## Supply Still Expanding
+
+Already decided direction: supply routes come from closest friendly city/source and can cross sea by convoy.
+
+Still expanding:
+
+- Which provinces count as cities.
+- Exact terrain supply values.
+- How often supply routes recalculate.
+- Whether supply theft gives resources to the enemy or only deletes supplies.
+- Whether route interception requires armies, forts, ships, sea-zone control, or all of these.
+- How visible routes are in normal mode versus supply map mode.
+
+## Terrain Still Expanding
+
+Need exact values for:
+
+- Movement cost.
+- Defender bonus.
+- Supply modifier.
+- Occupation modifier.
+- Development cost modifier.
+- Production modifier.
+- Which terrain types appear in first map.
+
+Current terrain list:
+
+- Plains.
+- Hills.
+- Mountains.
+- Forest.
+- Coast.
+- Island.
+- Urban.
+- Steppe.
+- Desert edge.
+
+## Buildings Still Expanding
+
+Need exact values for:
+
+- Cost.
+- Build time.
+- Slot use.
+- Upkeep.
+- Effects.
+- Research requirements.
+- Upgrade tiers.
+- Which buildings are available in version 1.
+
+Safe first set:
+
+- Market.
+- Workshop.
+- Barracks.
+- Town Hall.
+- Tax Office.
+- Council Hall.
+- Courthouse.
+- Fort.
+- Port.
+
+Still considering later:
+
+- Mustering Field.
+- Training Grounds.
+- Local Roads.
+- Trade Depot.
+- Customs House.
+- Counting House.
+- Treasury Office.
+- Armory.
+- Shipyard.
+- Supply Depot.
+- Border Fortress.
+
+## Research Still Expanding
+
+Need exact first research list and unlocks.
+
+Open questions:
+
+- Research point name.
+- Monthly progress formula.
+- Starting research by nation.
+- Whether research grants idea points.
+- Whether research uses catch-up and ahead-of-time costs.
+- Whether research continues only while server is active.
+
+## Formable Nations Still Expanding
+
+Need exact requirements for:
+
+- Required province sets.
+- Required ownership percent.
+- Key provinces.
+- Permanent buffs.
+- Temporary buffs.
+- Claims/cores granted.
+- Whether formables rename nations automatically.
+
+Paths still need balance:
+
+- Ottoman path.
+- Byzantine path.
+- Karaman path.
+- Balkan/Danubian paths.
+- Mamluk/Nile/Red Sea paths.
+- Ethiopia/Horn path.
+- Adal/Red Sea trade path.
+
+## Fog Of War Still Missing
+
+Planned for later, not first build.
+
+Need design for:
+
+- What owned provinces reveal.
+- What allies reveal.
+- What neighbors reveal.
+- Whether army strength is hidden.
+- Whether trade/supply routes are hidden.
+- How fog affects AI and debugging.
+
+Safe direction:
+
+- Delay fog of war until basic map, AI, and diplomacy are easy to debug.
+
+## Pathfinding Still Expanding
+
+Need design for:
+
+- Land routes.
+- Terrain movement cost.
+- Straits.
+- Sea routes.
+- Military access.
+- Enemy forts.
+- Supply route safety.
+- Blocked/occupied provinces.
+
+First version:
+
+- Shortest valid land path.
+
+Later:
+
+- Best path by movement cost, terrain, and supply safety.
+
+## UI Still Expanding
+
+Need screen plans for:
+
+- Nation selection.
+- Province inspector.
+- Economy panel.
+- Trade panel.
+- Military panel.
+- Diplomacy panel.
+- Research panel.
+- Building panel.
+- Supply route view.
+- Formable decision panel.
+- Ledger.
+- Debug panels for private tests.
+
+## Performance Still Expanding
+
+Need plan for:
+
+- Month tick smoothing.
+- AI batching.
+- Province calculation caching.
+- Pathfinding cost limits.
+- UI update throttling.
+- Debug performance timers.
+- Max province count for first build.
+
+## Platform Support Still Expanding
+
+Current priority:
+
+- PC first.
+
+Later:
+
+- Mobile/tablet support.
+- Console support.
+- Controller focus-ring UI.
+- Ship selection controls after ships exist.
+
+## GitHub Update Rule
+
+This file should track ideas still in progress.
+
+Move items to Completed only after David clearly approves or finalizes them.
