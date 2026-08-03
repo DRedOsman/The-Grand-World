@@ -1,1 +1,179 @@
+# Completed Decisions
 
+Project: The Grand World
+Last updated: August 3, 2026
+Status: Approved/settled planning decisions from Codex workspace
+
+## Project Identity
+
+- Game name: The Grand World.
+- Roblox Studio name: The Grand World.
+- GitHub repository name: The-Grand-World.
+- Local planning folder may still be named Living_Nations_Prototype to avoid breaking local paths.
+
+## Development Boundaries
+
+- Personal Roblox project owned by David.
+- Stay local-first and keep costs at $0 unless David approves a budget.
+- No publishing, spending, account creation, installs, repository setup changes, Roblox experience changes, or external messages without explicit confirmation.
+- Planning files are safe to update when David asks.
+- Implementation/code work waits for an approved work order.
+
+## Core Game Direction
+
+- Roblox grand strategy/geopolitical roleplay game.
+- First playable version should prove a smaller regional simulation before any full-world scope.
+- First map direction is 1444-inspired, not modern-day borders.
+- The map should be gameplay-first and historically inspired, not a perfect atlas.
+- Do not copy protected maps, UI, assets, code, text, icons, or exact implementations from reference games.
+
+## First Region Direction
+
+Primary regional focus:
+
+- Balkans.
+- Anatolia.
+- Aegean.
+- Egypt / Red Sea edge.
+- Ethiopia / Horn edge.
+
+Key strategic ideas:
+
+- Constantinople as a major trade/strait center.
+- Alexandria, Aleppo, Ragusa, and Crimea as major or route-endpoint trade nodes depending on scope.
+- Athens, Thrace/Edirne, Thessaloniki, Smyrna/Izmir, Trebizond, Sofia, Skopje, Varna, Nicosia, and Crete/Candia as possible minor nodes.
+
+## Starting Nation Roster
+
+Major nations selected:
+
+- Ottoman Empire.
+- Mamluk Sultanate.
+- Ethiopian Empire.
+
+Minor nations selected:
+
+- Byzantium.
+- Serbia.
+- Wallachia.
+- Karaman.
+- Adal Sultanate.
+
+## Tutorial Decision
+
+- Every playable nation should be a possible tutorial nation.
+- Tutorial difficulty changes by nation, but every playable nation needs a briefing, objectives, warnings, and suggested first actions.
+- Tutorial styles include trade, military, survival, stability, and development.
+
+## Province Rules
+
+- Every province has at least one resource.
+- Every province contributes trade value and province trade power.
+- Every province belongs to a trade node.
+- Provinces track owner, controller, terrain, population, development, manpower, unrest, autonomy, buildings, cores, claims, ports, and neighbors.
+
+## Resource And Trade Rules
+
+- Each province has a main resource.
+- Each resource has value and production amount.
+- Trade value comes from goods produced and resource value.
+- Trade power determines influence in trade nodes.
+- Major trade nodes should matter strategically and economically.
+- Minor trade nodes should be useful but not dominate the whole region.
+
+## Buildings Decision
+
+Province buildings should support:
+
+- Manpower.
+- Province development.
+- Trade power.
+- Province income.
+- Goods produced / amount produced.
+- Political or admin power.
+- Stability and unrest reduction.
+- Defense with walls, forts, and border fortresses.
+
+Safe first building set:
+
+- Market.
+- Workshop.
+- Barracks.
+- Town Hall.
+- Tax Office.
+- Council Hall.
+- Courthouse.
+- Fort.
+- Port for coastal provinces.
+
+## National Focuses Decision
+
+- National focuses are the country's active direction.
+- Policies are adjustable settings.
+- National ideas are longer-term identity bonuses.
+- First focus examples include Trade Growth, Army Readiness, Internal Stability, Provincial Development, Diplomatic Security, Frontier Expansion, Maritime Control, and Treasury Recovery.
+
+## Research Direction
+
+- Research should unlock system depth gradually.
+- First categories: Administration, Economy, Trade, Military, Infrastructure.
+- Safe first version: one active research at a time, monthly progress, clear unlock previews, and only small Tier 1/Tier 2 research sets.
+
+## Formable Nations Decision
+
+- Nations can form larger identities after owning a required percentage of land and key provinces.
+- Forming a nation grants small permanent buffs and temporary momentum buffs.
+- Temporary buffs can affect economy, military, and stability.
+- Formation should not instantly annex land for free.
+
+Example paths:
+
+- Ottomans: Consolidated Ottoman State -> Imperial Ottoman Ascendancy -> Mediterranean Hegemony.
+- Byzantium: Restored Greek Realm -> Restored Eastern Empire -> Mediterranean Imperial Restoration.
+- Karaman: United Anatolian Sultanate -> Sultanate Of Rum.
+- Serbia/Wallachia: Balkan or Danubian regional paths.
+- Mamluks/Ethiopia/Adal: Nile, Red Sea, Horn, and trade-route formables.
+
+## Combat Direction
+
+- First unit: Infantry.
+- First combat should be readable before deep.
+- Combat should use strength, morale, terrain, supply, defender bonus, forts/walls, and later equipment ratio.
+- War should cost money, manpower, equipment, morale, supply, stability, and time.
+
+## Equipment Direction
+
+- First equipment good later: Military Equipment.
+- Basic production chain: Iron + Money + Armory -> Military Equipment.
+- Equipment is used for recruitment and reinforcement.
+- Equipment shortages weaken units or slow recruitment rather than fully blocking all recruitment.
+
+## Terrain Direction
+
+- First terrain types: plains, hills, mountains, forest, coast, island, urban, steppe, desert edge.
+- Terrain affects movement, defender bonus, supply, occupation speed, development cost, building value, and AI choices.
+- Mountains and desert-edge provinces should be hard to supply.
+- Farm/plains and friendly cities should have strong supply.
+
+## Supply Direction
+
+- Armies draw supply from the closest valid friendly city, port, capital, or supply depot.
+- Supply can travel by land or overseas by convoy.
+- Supply routes can be safe, strained, risky, raided, or blocked.
+- Supply can be intercepted, stolen, or cut off in certain circumstances.
+
+## Convoy Direction
+
+- Convoys are logistics capacity, not combat units at first.
+- Convoys move supply and equipment overseas.
+- Simple production chain: Timber + Money + Port -> Convoys.
+- Later chain: Timber + Cloth + Iron + Money + Port/Shipyard -> Convoys.
+
+## Still Not Approved For Action
+
+- No public release.
+- No monetization.
+- No Roblox publishing.
+- No tool installs.
+- No collaborator access.
+- No irreversible repository or Studio changes without confirmation.
