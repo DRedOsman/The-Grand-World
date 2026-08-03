@@ -169,6 +169,15 @@ Example paths:
 - Simple production chain: Timber + Money + Port -> Convoys.
 - Later chain: Timber + Cloth + Iron + Money + Port/Shipyard -> Convoys.
 
+## Starting Balance And Cost Scale
+
+- The Grand World should cost more and take longer than the reference pace.
+- National actions should feel like commitments, especially buildings, recruitment, equipment production, convoy production, research, diplomacy, war, and major province development.
+- Nations need larger starting money and resource stockpiles so players can actually make decisions during the opening instead of waiting with nothing to do.
+- Major nations need especially large starting reserves because they have more provinces, more buildings, larger armies, larger supply routes, stronger rivals, and higher administration demand.
+- Starting money should scale with demand, not only with strength.
+- Exact starting money and resource numbers are still balance work, but the direction is approved: higher costs, longer timelines, and larger starting reserves.
+
 ## Still Not Approved For Action
 
 - No public release.
