@@ -1,7 +1,7 @@
 # Completed Decisions
 
 Project: The Grand World
-Last updated: August 3, 2026
+Last updated: August 4, 2026
 Status: Approved/settled planning decisions from Codex workspace
 
 ## Project Identity
@@ -177,6 +177,17 @@ Example paths:
 - Major nations need especially large starting reserves because they have more provinces, more buildings, larger armies, larger supply routes, stronger rivals, and higher administration demand.
 - Starting money should scale with demand, not only with strength.
 - Exact starting money and resource numbers are still balance work, but the direction is approved: higher costs, longer timelines, and larger starting reserves.
+
+## Release Readiness Guardrails
+
+- The prototype should be smaller than the final dream, but its data should be shaped like the release game.
+- Important IDs should be stable: province IDs, nation IDs, resource IDs, trade-node IDs, and scenario version IDs.
+- Saves and persistent data should wait until the local/private game loop is working.
+- Private test admin tools should exist before public release, but only for private testing.
+- Server-authoritative logic is required for core state like money, resources, ownership, armies, diplomacy, research, and buildings.
+- Early communication and diplomacy should use structured actions, not custom user-generated text.
+- Public release should wait for a clear release gate checklist.
+- Monetization remains out of scope unless David explicitly approves it later.
 
 ## Still Not Approved For Action
 
