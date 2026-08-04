@@ -1,7 +1,7 @@
 # Working On
 
 Project: The Grand World
-Last updated: August 3, 2026
+Last updated: August 4, 2026
 Status: Planning topics still expanding or not fully locked
 
 ## Immediate Planning Priority
@@ -80,6 +80,39 @@ Safe placeholder direction:
 - Minor nations should start with enough for at least one meaningful build, one military or diplomacy move, and one tutorial goal.
 - Survival minors should be tight but not helpless.
 - Exact numbers should be tuned after the first playable economy loop exists.
+
+## Release Readiness Still Needed
+
+New planning file added locally: RELEASE_READINESS_AND_MISSING_SYSTEMS.md.
+
+Still need exact plans for:
+
+- Scenario versioning.
+- Save/load scope.
+- Private test admin tools.
+- Scenario data-entry workflow.
+- First 10-minute balance tests.
+- Nation onboarding cards.
+- Map clarity rules.
+- Alert/notification list.
+- War declaration confirmation rules.
+- Multiplayer nation ownership rules.
+- AI takeover behavior when players leave.
+- Server authority/security rules.
+- Communication and user-generated-content boundaries.
+- Historical sensitivity rules.
+- Release gate checklist.
+
+Recommended next work orders:
+
+- WO-014: First 1444 Map Boundary.
+- WO-015: Province ID Draft.
+- WO-016: Starting Nation Scenario Sheet.
+- WO-017: First Economy Formula Pass.
+- WO-018: First UI Wireframe Pass.
+- WO-019: Private Test Admin Plan.
+- WO-020: Server Authority Rules.
+- WO-021: Release Gate Checklist.
 
 ## Economy Formulas Still Needed
 
